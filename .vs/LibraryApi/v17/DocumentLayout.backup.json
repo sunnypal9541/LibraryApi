@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Authentication\\LibraryApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\reportscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\borrowcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\memberscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\controllers\\bookscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\model\\member.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\data\\librarycontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\model\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\model\\borrowrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|d:\\authentication\\libraryapi\\libraryapi\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9A199D78-7414-45D8-9445-DD040691025B}|LibraryApi\\LibraryApi.csproj|solutionrelative:libraryapi\\model\\book.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ReportsController.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\ReportsController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\ReportsController.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\ReportsController.cs",
+              "RelativeToolTip": "LibraryApi\\Controllers\\ReportsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:14:52.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BorrowController.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\BorrowController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BorrowController.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\BorrowController.cs*",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BorrowController.cs*",
+              "ViewState": "AgIAACQAAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:14:11.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MembersController.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\MembersController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\MembersController.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\MembersController.cs*",
+              "RelativeToolTip": "LibraryApi\\Controllers\\MembersController.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:13:37.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BooksController.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Controllers\\BooksController.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Controllers\\BooksController.cs*",
+              "RelativeToolTip": "LibraryApi\\Controllers\\BooksController.cs*",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:13:01.937Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\appsettings.json",
+              "RelativeDocumentMoniker": "LibraryApi\\appsettings.json",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\appsettings.json",
+              "RelativeToolTip": "LibraryApi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-02T15:11:52.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Program.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Program.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Program.cs*",
+              "RelativeToolTip": "LibraryApi\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:11:41.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LibraryContext.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Data\\LibraryContext.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Data\\LibraryContext.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Data\\LibraryContext.cs*",
+              "RelativeToolTip": "LibraryApi\\Data\\LibraryContext.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:11:17.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "BorrowRecord.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\BorrowRecord.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Model\\BorrowRecord.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\BorrowRecord.cs*",
+              "RelativeToolTip": "LibraryApi\\Model\\BorrowRecord.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:10:18.703Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Member.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\Member.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Model\\Member.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\Member.cs*",
+              "RelativeToolTip": "LibraryApi\\Model\\Member.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:09:44.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Book.cs",
+              "DocumentMoniker": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\Book.cs",
+              "RelativeDocumentMoniker": "LibraryApi\\Model\\Book.cs",
+              "ToolTip": "D:\\Authentication\\LibraryApi\\LibraryApi\\Model\\Book.cs*",
+              "RelativeToolTip": "LibraryApi\\Model\\Book.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-02T15:09:07.65Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
